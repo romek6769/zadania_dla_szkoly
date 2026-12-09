@@ -153,5 +153,5 @@ Wybierz opcje (1-6): 1
 
 ## Autor
 
-* **Autor:** [Roman Shchepet]
+* **Autor:** Roman Shchepet
 * **Data wykonania:** 25.11.2026
